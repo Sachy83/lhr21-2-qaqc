@@ -1,0 +1,8 @@
+# Rehlko QA/QC checklists (L1, L2, L3) - Netlify settings. Set the Netlify base directory to rehlko-qaqc.
+# Nothing is built: the form is published from site/ and the shared copy runs from
+# netlify/functions/qaqc.mjs. The project code is the environment variable QAQC_CODE,
+# set in Netlify (Project configuration > Environment variables) - never in this repository.
+[build]
+  publish = "site"
+  functions = "netlify/functions"
+  command = "echo 'nothing to build'"

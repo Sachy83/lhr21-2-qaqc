@@ -1,5 +1,7 @@
 # LHR21.2 Site Installation QA/QC – mobile form (19/10/2026 – v13 shared copy)
 
+> The customisable version for any project (L1, L2 and L3 from the Rehlko checklist library) is in [`rehlko-qaqc/`](rehlko-qaqc/README.md). It runs as a separate Netlify site and does not affect this form.
+
 Rehlko · VANTAGE LHR21.2 · REHLKO-D11-QAQC-SITE-R05
 
 * `site/` – the form as a web page. Phones open the Netlify link; it works offline after the first visit.
